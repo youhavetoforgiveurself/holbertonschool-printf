@@ -38,6 +38,9 @@ int print_specifier(char specifier, va_list *args)
 	if (specifier == 's')
 		return (print_string(va_arg(*args, char *)));
 
+	if (specifier == 'd' || specifier == 'i')
+		return (print_integer(va_arg(*args, int)));
+
 	if (specifier == '%')
 		return (_putchar('%'));
 
