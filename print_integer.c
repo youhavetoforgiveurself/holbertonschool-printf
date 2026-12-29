@@ -1,10 +1,10 @@
 #include "main.h"
 
 /**
- * print_unsigned - Prints an unsigned integer
- * @n: Number to print
+ * print_unsigned - prints an unsigned integer
+ * @n: number to print
  *
- * Return: Number of characters printed
+ * Return: number of characters printed, or -1 on failure
  */
 int print_unsigned(unsigned int n)
 {
@@ -25,10 +25,10 @@ int print_unsigned(unsigned int n)
 }
 
 /**
- * print_integer - Prints a signed integer
- * @n: Number to print
+ * print_integer - prints a signed integer
+ * @n: number to print
  *
- * Return: Number of characters printed
+ * Return: number of characters printed, or -1 on failure
  */
 int print_integer(int n)
 {
@@ -40,6 +40,8 @@ int print_integer(int n)
 		if (_putchar('-') == -1)
 			return (-1);
 		count++;
+
+		/* use unsigned arithmetic to avoid overflow with INT_MIN */
 		num = 0U - (unsigned int)n;
 	}
 	else
