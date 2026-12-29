@@ -1,4 +1,4 @@
-#Can AI Really Review Low-Level C? What I Learned from Reviewing a Custom `printf`
+# Can AI Really Review Low-Level C? What I Learned from Reviewing a Custom `printf`
 
 ## 1. Introduction
 
@@ -173,6 +173,30 @@ My main takeaway from this `printf` review is simple: separate **what the source
 Then compare every finding with the actual assignment requirements.
 
 AI feedback becomes valuable when a programmer checks it critically—not when it is treated as a verdict.
+
+## 8. Changes after mentor feedback
+
+The original review above was based on the previous implementation.
+After receiving my mentor's feedback, I made a few changes to
+improve the project.
+
+I replaced the conditional dispatcher with function pointers.
+Each specifier is now matched with its handler, making the code
+easier to extend.
+
+I also added a comment explaining why unsigned arithmetic is
+used to handle INT_MIN safely without signed overflow.
+
+My teammate committed the original implementation, while my
+individual work focused on reviewing the code and AI feedback.
+During the revision, I updated the dispatcher, header file,
+comments and documentation.
+
+Independent tests on a reconstructed copy of the source covered
+the required specifiers, return values and edge cases.
+
+These changes helped me understand the full program better and
+the importance of clear documentation and code structure.
 
 ---
 
