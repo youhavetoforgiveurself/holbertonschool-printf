@@ -1,10 +1,10 @@
-#include "main.h"
+u#include "main.h"
 
 /**
- * _putchar - Writes a character to stdout
- * @c: Character to print
+ * _putchar - prints a character to stdout
+ * @c: character to print
  *
- * Return: Number of bytes written
+ * Return: 1 on success, -1 on failure
  */
 int _putchar(char c)
 {

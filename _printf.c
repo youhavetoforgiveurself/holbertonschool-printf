@@ -1,10 +1,10 @@
 #include "main.h"
 
 /**
- * _printf - Prints output according to a format
- * @format: Format string
+ * _printf - prints text according to a format
+ * @format: format string
  *
- * Return: Number of characters printed or -1 on failure
+ * Return: number of characters printed, or -1 on failure
  */
 int _printf(const char *format, ...)
 {
