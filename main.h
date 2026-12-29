@@ -23,7 +23,7 @@ int print_string(va_list *args);
 int print_percent(va_list *args);
 int print_number(va_list *args);
 int print_specifier(char specifier, va_list *args);
-int print_unsigned(unsigned int n);
+int print_digits(unsigned int n);
 int print_integer(int n);
 
 #endif

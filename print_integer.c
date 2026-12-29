@@ -1,18 +1,18 @@
 #include "main.h"
 
 /**
- * print_unsigned - prints an unsigned integer
+ * print_digits - prints an unsigned integer
  * @n: number to print
  *
  * Return: number of characters printed, or -1 on failure
  */
-int print_unsigned(unsigned int n)
+int print_digits(unsigned int n)
 {
 	int count = 0, result;
 
 	if (n / 10)
 	{
-		result = print_unsigned(n / 10);
+		result = print_digits(n / 10);
 		if (result == -1)
 			return (-1);
 		count += result;
@@ -47,7 +47,7 @@ int print_integer(int n)
 	else
 		num = (unsigned int)n;
 
-	result = print_unsigned(num);
+	result = print_digits(num);
 	if (result == -1)
 		return (-1);
 
